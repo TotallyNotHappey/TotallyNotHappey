@@ -1,10 +1,10 @@
 <h3 align="center">
   <p>hi welcome to my profile or smth</p>
 
-# hi
-
-# <img src="Media/hi.gif">
+might update this later lmk
 
 # ok
+
+<img src="Media/hi.gif">
 
 </h3>
