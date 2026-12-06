@@ -5,6 +5,4 @@ might update this later lmk
 
 # ok
 
-<img src="Media/hi.gif">
-
 </h3>
